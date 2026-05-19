@@ -187,7 +187,7 @@ if ($_SESSION['role'] != "admin") {
         <hr class="border-t border-purple-500/10 mt-5 mb-4 w-full max-w-4xl mx-auto" />
 
         <div class="pb-5 flex-col text-center text-[11px] text-purple-400/40 tracking-wide">
-            <p class="font-medium">&copy; 2026 <span class="text-purple-500/40">-Yurtzy</span></p>
+            <p class="font-medium">&copy; 2026 <span class="text-purple-500/40">Rellyan</span></p>
         </div>
     </footer>
 
